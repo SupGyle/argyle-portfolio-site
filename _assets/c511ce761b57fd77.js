@@ -1,0 +1,11 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[27918],{
+
+/***/ 355285:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);__web_req__(261896);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {__c.rTc={Kk:__c.xC()(({$x:{expr:a}})=>({...__c.mV,metadata:{type:"demo-11",name:__c.Fb("vAIjvQ",[11])},DS:["responsive"],C:{type:0,ct:({C:b})=>{const c=a.classes.XW;var d=a.classes.V3;const e=a.classes.hR,f=__c.LUb.create({...__c.o1b,box:{top:50,left:50,width:50,height:50},hn:[4],Sc:2,text:{...__c.gH,stream:__c.Gh.pb().gb("\n").build()},Cb:void 0});Object.defineProperty(f,"text",{get:()=>b.ttb});const g=d.create({},{S:{ab:a.list([()=>e.create({d:"M75 50 L100 100 L50 100 Z"},{S:{fill:c.create({},{attributes:{color:"#f5a623",
+na:.2}})}})]),zb:a.list([f])},attributes:{top:50,left:50,width:50,height:50,viewBox:{top:50,left:50,width:50,height:50},Wd:{AA:!0,EE:!1,FE:!1,SC:!1,VD:!1,dD:!1}}});d={text:{...__c.gH,stream:__c.Gh.pb().attrs({color:"#ff5555","font-size":12}).gb("hi cell\n").build()},Cb:void 0};d={...__c.T0b,content:d};const h=__c.zVb.create({...__c.R0b,id:"LBBBBBBBBBBBBBBH",layout:{...__c.S0b,columns:[{id:"A",width:50},{id:"B",width:50}],rows:[{height:1,minHeight:1,Wl:new Map([["A","A1"],["B","B1"]])}],cellPadding:2,
+borderStyle:{color:"#4df04a",weight:.5,Pc:[]}},cells:new Map([["A1",d],["B1",d]]),top:15,left:10,width:80,height:18,J:280,O:63,locked:!0,Wd:{AA:!0,EE:!1,FE:!1,SC:!1,VD:!1,dD:!1}});Object.defineProperty(h.cells.get("A1").content,"text",{get:()=>b.e7a});Object.defineProperty(h.cells.get("B1").content,"text",{get:()=>b.g7a});d={...__c.n1b,text:{...__c.gH,stream:__c.Gh.pb().attrs({color:"#281caf","font-size":3}).gb("ok ?\n").build()},width:16,height:14,position:.5};const k=__c.mT.create({...__c.m1b,start:{...__c.UT,
+position:{top:60,left:10}},end:{...__c.UT,marker:3,position:{top:60,left:50}},id:"LBBBBBBBBBBBBBJ",top:58,left:10,width:40,height:4,weight:2,color:"#00c4cc",zb:[d]});Object.defineProperty(k.zb.first(()=>!0),"text",{get:()=>b.jib});return{Ma:a.list(()=>[g,h,k])}}}}))};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/c511ce761b57fd77.js.map

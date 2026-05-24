@@ -1,0 +1,8 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[37486],{
+
+/***/ 559274:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var aJc=function(a,b){return{...b,files:b.files.map(c=>({...c,url:$Ic(a,c.url)})),YV:b.YV?.map(c=>({...c,url:$Ic(a,c.url)})),Sqb:b.Sqb?.map(c=>({...c,url:$Ic(a,c.url)}))}},bJc=function(a,b){return{...b,fonts:b.fonts.map(c=>aJc(a,c))}},$Ic=function(a,b){b=new URL(b);b.pathname=`/_framed/${encodeURIComponent(a.jk.ee)}${b.pathname}`;return b.toString()},cJc=function(a,b){b=new URL(b);b.pathname=`/_framed/${encodeURIComponent(a.jk.ee)}${b.pathname}`;return b.toString()},dJc=__webpack_require__(929846)._;__c.eJc=class{async aG(a){const b=dJc()();try{return b.r(await b.s(this.wA.aG(a))).map(c=>bJc(this,c))}finally{b.s()}}lw(a){return(a=this.wA.lw(a))&&bJc(this,a)}cL(a){return this.wA.cL(a)}constructor(a,b){this.jk=a;this.wA=b}};__c.fJc=class{async gU(a){return this.tk.gU(a)}FJ(a,b){a=this.tk.FJ(a,b);if(a!=null)return{...a,url:cJc(this,a.url)}}Pua(a){a=this.tk.Pua(a);if(a!=null)return a.map(b=>({...b,src:cJc(this,b.src)}))}constructor(a,b){this.jk=a;this.tk=b}};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/0e64a57013408a38.js.map

@@ -1,0 +1,11 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[79745],{
+
+/***/ 558396:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);__web_req__(261896);__web_req__(143712);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var Lmd=__webpack_require__(296713),I6=Lmd.jsx,J6=Lmd.jsxs;var Mmd=__webpack_require__(40113).PA;var Nmd=__webpack_require__(622889),Omd=Nmd.sH,Pmd=Nmd.XI;var Qmd;Qmd=class{static G(a){__c.L(a,{ZQa:Omd.ref})}constructor(a){Qmd.G(this);this.ZQa=a}};
+__c.pTc={FFa:{TEXT:"text"},Kk:__c.xC()(()=>({...__c.mV,metadata:{type:"demo-9",name:__c.Fb("vAIjvQ",[9])},BA:()=>new Qmd(!1),C:__c.wC(Mmd(({data:{C:a,local:b},Od:c})=>{const d=b.ZQa;return I6("div",{className:"uYWfzg",onClick:Pmd(()=>{b.ZQa=!d}),children:I6("div",{className:`${"S_dK9w"} ${d?"jOUjEg":""}`,children:J6("div",{className:"_0CDycQ",children:[J6("div",{className:"qY2Chg",children:[I6("div",{className:"brO_NQ",style:{borderRadius:`${a.X}px`},children:I6(c.$g,{fill:a.ddb})}),J6("div",{className:"hxs9tg",
+children:[I6(c.yo,{PB:"text",children:I6(c.oj,{text:__c.cl.create({...__c.gH,stream:__c.ch(__c.Gh.pb().attrs({...__c.qZ(a.uo),color:"#000000"}).gb(a.edb)).build()})})}),I6("div",{children:I6(c.oj,{text:__c.cl.create({...__c.gH,stream:__c.ch(__c.Gh.pb().attrs({...__c.qZ(a.uo),color:"#000000","font-weight":"normal","font-style":"normal",decoration:"none",strikethrough:"none","list-marker":"none","font-size":(a.uo.size??16)/2}).gb("(Tap to reveal)")).build()})})})]})]}),J6("div",{className:"_0lBZVg",
+children:[I6("div",{className:"brO_NQ",style:{borderRadius:`${a.X}px`},children:I6(c.$g,{fill:a.U5a})}),I6("div",{className:"hxs9tg",children:I6(c.yo,{PB:"text",children:I6(c.oj,{text:__c.cl.create({...__c.gH,stream:__c.ch(__c.Gh.pb().attrs({...__c.qZ(a.uo),color:"#000000"}).gb(a.V5a)).build()})})})})]})]})})})}))}))};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/c33c37d91665f23b.js.map

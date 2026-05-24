@@ -1,0 +1,10 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[64414],{
+
+/***/ 744243:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var Ndd=__webpack_require__(296713),d5=Ndd.jsx,Odd=Ndd.jsxs;var Pdd=__webpack_require__(40113).PA;var Qdd=__webpack_require__(978109),Rdd=Qdd.useCallback,Sdd=Qdd.useMemo,Tdd=Qdd.useState;var Udd=__webpack_require__(594314).A;var Vdd=class{get l8(){return!this.dm.active}get $J(){return __c.Ny()||this.isPlaying||this.Xj}get r8(){return!this.$J}get isPlaying(){return this.Ml.isPlaying(this.fill)}get pe(){return this.Ml.pe(this.fill)}get Xj(){return this.Ml.Xj(this.fill)}get Vj(){return this.Ml.Vj(this.fill)}get duration(){return this.Ml.getDuration(this.fill)}get zq(){return this.Ml.getState(this.fill).zq}get currentTime(){return this.Ml.getCurrentTime(this.fill)}get gi(){return __c.rD(this.Ml,this.fill)}get volume(){return this.Ml.getVolume(this.fill)}get muted(){return this.volume===
+0}constructor(a,b,c){this.Ml=a;this.fill=b;this.dm=c;this.contentType=1;this.wa=this.zIndex=void 0;this.qia=this.DO=this.TT=this.KD=this.tRa=this.OQa=this.bK=this.oia=!0;this.QT=this.yZa=!1}};__c.G4a={lca:Pdd(a=>{const {Ml:b,s1a:c,nBb:d,...e}=a,f=e.item;__c.x(f.type==="design");const [g,h]=Tdd(0),k=Sdd(()=>new __c.vgb,[]),l=__c.y(__c.bE(c,__c.y(f.V.first()))),m=Rdd(r=>{r!=null&&k.Zla(r)},[k]),n=k.active?{width:g,left:0}:a.je,p=Sdd(()=>new Vdd(b,l,k),[l,k,b]),q=Sdd(()=>new __c.wD(b,l),[l,b]);return a.ja.dg?.JAa!=null?d5(d,{...e}):d5(Udd,{onResize:r=>h(r.entry?.width??0),children:({measureRef:r})=>Odd("div",{ref:__c.ry(m,r),className:"jkKFFw",children:[d5(d,{...e,je:n}),d5(__c.vD,{store:p,
+controller:q,VBa:!0,dm:k})]})})})};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/38d5c626decfbd31.js.map

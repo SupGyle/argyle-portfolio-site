@@ -1,0 +1,12 @@
+(globalThis["webpackChunk_canva_web"] = globalThis["webpackChunk_canva_web"] || []).push([[44057],{
+
+/***/ 972068:
+function(_, __, __webpack_require__) {__webpack_require__.n_x = __webpack_require__.n;const __web_req__ = __webpack_require__;__web_req__(905716);__web_req__(597172);__web_req__(734120);__web_req__(261896);__web_req__(143712);globalThis._5f74ec40302898c5a55451c9fbd04240 = globalThis._5f74ec40302898c5a55451c9fbd04240 || {};(function(__c) {var u6=__c.u6;var Zld=function(){return{ref:void 0,set:a=>{__c.u(a==null)}}},$ld=__webpack_require__(296713),amd=$ld.Fragment,v6=$ld.jsx,bmd=$ld.jsxs;var cmd=__webpack_require__(40113).PA;var dmd;dmd=(a,b={})=>__c.pZ(a,{color:"#ffffff",...b});
+__c.sTc={Kk:__c.xC()(({$x:{expr:a}})=>({...__c.mV,metadata:{type:"demo-12",name:__c.Fb("vAIjvQ",[12])},DS:["responsive"],BA:__c.Vld,C:__c.wC(cmd(({data:{C:b,local:c},Ha:{page:d,Ib:e},Od:f})=>{const g=a.classes.XW,h=a.classes.Toa,k=[`Document ID: ${d.container.id}`,`Language: ${d.container.language??"not set"}`,`Interactivity: ${e>10?"PERSISTENT":"NONE"}`,`Selected: ${c.selected}`,""].join("\n");d=()=>b.width/2+5;const l=a.computed(()=>b.Ka.length),m=u6(b,{Ka:void 0}),n=u6(b,{X:void 0}).map(r=>[r],
+([r])=>r),p=[],q=h.create({},{S:{fill:g.create({},{S:{Na:Zld()}})},attributes:{weight:u6(b,{Rd:void 0}),color:__c.t6(u6(b,{borderColor:void 0})),Pc:u6(b,{oda:void 0}).map(r=>r??p,r=>r.length?r:void 0),gf:!0}});return bmd(amd,{children:[Array(l()).fill(null).map((r,t)=>v6(f.Kx,{args:{},S:{stroke:a.box(q),fill:g.create({},{S:{Na:Zld()},attributes:{color:__c.t6(m.project(__c.Qld(t)))}})},attributes:{locked:!1,top:0,left:()=>Math.max(t*b.width/l()-.5,0),width:()=>b.width/l()+.5,height:()=>b.height,X:n}},
+t)),v6(f.eu,{args:{},S:{text:()=>dmd(k,{color:b.Ad,...__c.qZ(b.uo)})},attributes:{top:5,left:5,width:40,height:40}}),v6(f.eu,{args:{},S:{text:()=>b.label},attributes:{top:()=>b.height-40-5,left:d,width:40,height:40}}),v6(f.eu,{args:{},S:{text:()=>c.ieb},attributes:{top:5,left:d,width:40,height:40},q1:!1}),v6(f.yo,{PB:"footest",style:{position:"absolute",top:b.height-40-5,left:5,width:40,height:40,color:b.Ad},children:v6(f.oj,{text:dmd("This text is rendered as a normal React component.",{color:b.Ad,
+...__c.qZ(b.uo)})})})]})}))}))};
+}).call(globalThis, globalThis._5f74ec40302898c5a55451c9fbd04240);}
+
+}])
+//# sourceMappingURL=sourcemaps/58f7d966588bdda1.js.map
